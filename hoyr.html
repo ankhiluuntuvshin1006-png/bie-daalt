@@ -1,0 +1,30 @@
+<html>
+    <head>
+<style>
+        body{
+            background-color:pink;
+        }
+      </style>
+    </head>
+    <body>
+        <h3>Гараас m тоо өгөгдсөн бол 1-ээс m хүртэлх тоонуудын нийлбэрийг ол.</h3>
+        <input type="number" id="too">
+        <button  onclick="s()">click</button>
+        <p id="result"></p>
+        <li><a href="index.html">bodlogo1</a></li>
+        <li><a href="hoyr.html">bodlogo2</a></li>
+        <li><a href="gurav.html">bodlogo3</a></li>
+        <script>
+            function s(){
+                var m, s=0, i=1;
+                m=document.getElementById("too").value;
+                m=Number(m);
+                while(i<=m){
+              s=s+i;
+              i++;
+                document.getElementById("result").innerHTML=s;
+                }
+            }
+        </script>
+    </body>
+</html>

@@ -1,0 +1,33 @@
+<html>
+    <head>
+<style>
+        body{
+            background-color:pink;
+        }
+      </style>
+    </head>
+    <body>
+        <h3>Гараас a бүхэл тоо өгөгдсөн бол 3-ын цифр хэдэн ширхэг байгааг ол.</h3>
+        <input type="number" id="too">
+        <button  onclick="s()">click</button>
+        <p id="result"></p>
+        <li><a href="index.html">bodlogo1</a></li>
+        <li><a href="hoyr.html">bodlogo2</a></li>
+        <li><a href="gurav.html">bodlogo3</a></li>
+        <script>
+            function s(){
+                var a, c, count=0;
+                a=document.getElementById("too").value;
+                a=Number(a);
+                while(a!=0){
+              c=a%10;
+              a=(a-c)/10;
+              if(c==3){
+                count++;
+              }
+              window.alert(count);
+                }
+            }
+        </script>
+    </body>
+</html>
